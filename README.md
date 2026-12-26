@@ -1,3 +1,7 @@
+<p align="center"><img src="docs/readme/banner.svg" alt="WORLDGPZ. Every signal. One eye on the world." width="100%"></p>
+
+<p align="center"><img src="docs/readme/preview.gif" alt="WORLDGPZ interface in motion" width="85%"></p>
+
 # WORLDGPZ — God’s Eye
 
 ### Real-time global signal intelligence dashboard by ThaddeusTechz
